@@ -1,0 +1,2 @@
+ALTER TABLE experiencias
+ALTER COLUMN descricao TYPE VARCHAR(1000);

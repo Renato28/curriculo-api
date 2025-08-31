@@ -1,0 +1,2 @@
+ALTER TABLE curriculos
+ALTER COLUMN resumo TYPE VARCHAR(500);
